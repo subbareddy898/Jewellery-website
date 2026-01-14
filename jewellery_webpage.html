@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Studio of Art Jewellery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fff1eb, #ace0f9);
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #ff512f, #dd2476);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        header p {
+            margin-top: 8px;
+            font-size: 1.1rem;
+        }
+        .container {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 35px rgba(0,0,0,0.15);
+        }
+        .icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+        .bangles { color: #ff9a9e; }
+        .chains { color: #a18cd1; }
+        .earrings { color: #fbc2eb; }
+        .card h2 {
+            margin: 10px 0;
+        }
+        .price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #27ae60;
+        }
+        .btn {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(90deg, #11998e, #38ef7d);
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        .btn:hover {
+            opacity: 0.85;
+        }
+        footer {
+            background: #222;
+            color: #ddd;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        footer a {
+            color: #38ef7d;
+            text-decoration: none;
+            font-weight: bold;
+        }
+       .product-img {
+             width: 100%;
+             height: 220px;
+             object-fit: cover;                
+             border-radius: 12px;
+             margin-bottom: 15px;
+}
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Studio of Art Jewellery</h1>
+    <p>Bangles • Chains • Ear Rings | Starting from just <strong>₹100/-</strong></p>
+</header>
+
+<div class="container">
+    <div class="products">
+        <div class="card">
+            <div class="icon bangles">💍</div>
+ <img src="C:\Users\subba\Downloads\WhatsApp Image 2026-01-13 at 1.39.47 PM.jpeg" alt="Designer Silk Thread Bangles" class="product-img">
+            <h2>Designer Bangles</h2>
+            <p>Trendy and colorful bangles for every occasion.</p>
+            <div class="price">From ₹100/-</div>
+            <button class="btn" onclick="alert('Thank you for your interest in Bangles!')">View Collection</button>
+        </div>
+
+        <div class="card">
+            <div class="icon chains">📿</div>
+<img src="C:\Users\subba\Downloads\Chain.jpg" alt="Handmade Thread Chain" class="product-img">
+
+            <h2>Elegant Chains</h2>
+            <p>Simple to premium chains with beautiful designs.</p>
+            <div class="price">From ₹100/-</div>
+            <button class="btn" onclick="alert('Thank you for your interest in Chains!')">View Collection</button>
+        </div>
+
+        <div class="card">
+            <div class="icon earrings">✨</div>
+<img src="C:\Users\subba\Downloads\Ear Rings.jpg" alt="Handmade Yellow Ear Rings" class="product-img">
+            <h2>Stylish Ear Rings</h2>
+            <p>Lightweight and stylish ear rings for daily & party wear.</p>
+            <div class="price">From ₹100/-</div>
+            <button class="btn" onclick="alert('Thank you for your interest in Ear Rings!')">View Collection</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>For orders & enquiries, contact us at:</p>
+    <p>📧 <a href="mailto:studioofart22@gmail.com">studioofart22@gmail.com</a></p>
+    <p>© 2026 Studio of Art Jewellery</p>
+</footer>
+
+</body>
+</html>
